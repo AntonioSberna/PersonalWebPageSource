@@ -467,6 +467,8 @@ reviewer:
 
   - category: "Algorithms & AI"
     journals:
+      - name: "Automation in Construction"
+        url: "https://www.sciencedirect.com/journal/automation-in-construction"
       - name: "Engineering Applications of Artificial Intelligence"
         url: "https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence"
       - name: "Algorithms"
