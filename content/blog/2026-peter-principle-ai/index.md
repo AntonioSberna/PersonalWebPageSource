@@ -2,9 +2,9 @@
 title: "Peter Without a Plateau"
 subtitle: "On rising to a level of incompetence nobody can see"
 date: 2026-12-03
-place: "Pescara, Italy"
+place: "San Diego, US"
 draft: false
-description: "The Peter Principle had a built-in brake: sooner or later, incompetence shows. What happens to academia when AI takes the brake away?"
+description: "The Peter Principle had a built-in brake: sooner or later, incompetence shows. What happens to academia when agents takes the brake away?"
 ---
 
 This may be the first post in a while that is not about an AI dismantling mathematics.{{< note >}}Not for lack of material: another post on that is brewing.{{< /note >}} It is still about AI, mind you. But it starts in a classroom in Catania.
@@ -25,9 +25,9 @@ The first data agree. In [a field experiment](https://doi.org/10.1073/pnas.24226
 
 Academia is a textbook Peter hierarchy: every promotion is a metamorphosis into another job.{{< note >}}A post on these metamorphoses is half written and coming soon.{{< /note >}} Research, then proposals, then teaching, supervising, managing money and people, and at the top, judging. Each step is paid for in the currency of the previous one: papers, citations, h-index.{{< note >}}On what that currency is worth today, see [here](../2026-paper-trail-ends/).{{< /note >}}
 
-Twenty years is one academic generation. Today's PhD students will sit on hiring committees and grant panels around 2046. Many will be excellent: the tools do not forbid learning, they make it optional. But on paper, those who chose to learn and those who did not will look the same. And the job waiting at the top is judgment, telling the sound from the merely plausible: the one skill built only the slow way,{{< note >}}More on this [here](../2026-gym-for-theory/).{{< /note >}} and the one nobody checks on the way up when there is no plateau. A university where everyone has reached their level of incompetence, and nobody knows. Least of all them.
+Twenty years is one academic generation. Today's PhD students will sit on hiring committees and grant panels around 2046. Many will be excellent: the tools do not forbid learning, they make it optional. But on paper, those who chose to learn and those who did not will look the same. And the job waiting at the top is judgment, telling the sound from the merely plausible: the one skill built only the slow way,{{< note >}}More on this [here](../2026-llm-theory-gym/).{{< /note >}} and the one nobody checks on the way up when there is no plateau. A university where everyone has reached their level of incompetence, and nobody knows. Least of all them.
 
-This is why this post jumped the queue.{{< note >}}On why some posts feel more urgent than others, see [this one](../2026-why-this-blog/).{{< /note >}} Twenty years sounds far, but that generation is being trained, and hired, now.
+This is why this post jumped the queue.{{< note >}}On why some posts feel more urgent than others, I have a post cooking.{{< /note >}} Twenty years sounds far, but that generation is being trained, and hired, now.
 
 ## Giving the plateau back
 
@@ -39,6 +39,6 @@ Promote at random, if you must. But give Peter his plateau back.
 
 <div class="post-credits">
 
-Ideas and text are my own; the English was Claude Opus 5.5 optimized. The cover image was generated with Nano Banana 2.1 from my prompt optimized by Claude Sonet.
+Ideas and text are my own; the English was Claude Opus 5.5 optimized. The cover image was generated with Nano Banana 2.1 from my prompt optimized by Claude Sonnet.
 
 </div>
