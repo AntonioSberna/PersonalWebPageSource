@@ -39,6 +39,6 @@ Promote at random, if you must. But give Peter his plateau back.
 
 <div class="post-credits">
 
-Ideas and text are my own; the English was Claude Opus 5.5 optimized. The cover image was generated with [MODEL] from my prompt.
+Ideas and text are my own; the English was Claude Opus 5.5 optimized. The cover image was generated with Nano Banana 2.1 from my prompt optimized by Claude Sonet.
 
 </div>
