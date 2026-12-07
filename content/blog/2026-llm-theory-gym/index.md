@@ -51,6 +51,6 @@ Plato taught in a gymnasium, the [Academy](https://iep.utm.edu/plato-academy/), 
 
 <div class="post-credits">
 
-*The ideas and the text are mine, with the English optimized by Claude Opus 5.5. Illustration has been generated with Gemini 3 from prompts I wrote and Claude Opus 5.5 optimized.*
+*The ideas and the text are mine, with the English optimized by Claude Opus 5.5. Illustration has been generated with Nano Banana 2.1 from prompts I wrote and Claude Opus 5.5 optimized.*
 
 </div>

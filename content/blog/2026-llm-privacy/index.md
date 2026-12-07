@@ -59,6 +59,6 @@ Twenty days after this post{{< note >}} It is also the nudge I needed for a post
 {{% /update %}}
 
 
-<p class="post-credits">Illustrations generated with Gemini 3 from my own prompts, refined with Claude Opus 5.5.</p>
+<p class="post-credits">Illustrations generated with Nano Banana 2.1 from my own prompts, refined with Claude Opus 5.5.</p>
 
 
