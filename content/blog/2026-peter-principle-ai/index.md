@@ -1,7 +1,7 @@
 ---
 title: "Peter Without a Plateau"
 subtitle: "On rising to a level of incompetence nobody can see"
-date: 2026-12-03
+date: 2026-12-06
 place: "San Diego, US"
 draft: false
 description: "The Peter Principle had a built-in brake: sooner or later, incompetence shows. What happens to academia when agents take the brake away?"
