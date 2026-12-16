@@ -36,14 +36,17 @@ La burocrazia, curiosamente, ha preso la strada del Semantic Web. L'Unione Europ
 
 {questa parte deve essere scritta meglio, meno draconiana, deve partire dalla domanda sulla responsabilità: il problema di sostituire i moduli burocratici con discussioni è che le risposte non sono univoche (flag spuntato oppure no) ma devono essere interpretate e le persone (anche assistite da macchine) possono trovare modi per essere ambigui in modo che la situazione può essere scritta ad arte per essere essere implicitamente ambigua. Per questo una proposta può essere che comunuqe dietro c'è un form deterministico (un algoritmo, alla fine i form sono questo ma per valutare situazioni umane), per cui llm deve "compilare" anche se è solo dare la risposta a una serie di domande e dare anche il livello di affidabilità con cui llm è confidente nel dare la risposta. Ovviamente questo dipende dal peso del form, per il rinnovo di una carta di identità è un discorso, per altro si può chiedeere un livello di affidabilità diversa. }
 
-{continuare con lanciare un dubbio sulla privacy nell'utilizzo di algoritmi del genere, ovviamente anche ora il funzionario che fa gossip può usare le informazioni lette durante il lavoro, per}
+{continuare con lanciare un dubbio sulla privacy nell'utilizzo di algoritmi del genere, ovviamente anche ora il funzionario che fa gossip può usare le informazioni lette durante il lavoro, però in quel modo si ha una macchina che raccoglie tutte le informazioni personali (dati personali e sensibili, insieme a dati medici, opinioni filosofiche e politiche di una intera nazione o più), questo lanciare solo il dubbio ma dicendo che si deve pensare a come fare a separare il tutto. Ovviamente è molto più complicato di un sondaggio in cui si può anonimizzare e aggregare facilmente il dato, per la burocrazia ovviamente non si può ma ci sarà un modo per farlo, questioni che dovremo affrontare a breve}
 La proposta, quindi, non è abolire i moduli. È smettere di farli compilare ai cittadini. Teniamo il modulo come atto legale e lasciamo che a compilarlo sia la conversazione: il modulo smette di essere l'interfaccia e diventa la ricevuta. Per cominciare basterebbero tre regole. L'intera conversazione viene allegata alla pratica. Ogni rifiuto, e ogni dubbio, passa a un essere umano che legge quella conversazione. E il cittadino può sempre chiedere di parlare con quell'essere umano. Si sceglie una procedura con molti casi e poca posta in gioco, un cambio di residenza o il rinnovo di un certificato, e si misura l'unico numero che conta per chi sta dall'altra parte: il tempo tra la prima domanda e la risposta.
 
 Chi scrive le regole che l'agente segue, e chi controlla l'agente, è il punto in cui la faccenda diventa politica, ed è da lì che comincia il prossimo post.
 
-## Lasciapassare A39
 
-Asterix, se ricordate, sconfisse la Casa che Rende Folli chiedendo un lasciapassare che non esisteva, il lasciapassare A39, come stabilito dalla nuova circolare B65, finché a impazzire non furono gli impiegati. Resta l'unica uscita conosciuta. Forse la prossima sarà più silenziosa: nessun trucco, nessuna scala, solo una mattina in un ufficio pubblico senza coda, e un impiegato che legge soltanto le pratiche che meritano un essere umano.
+{aggiungi un po' di spazio verticale vuoto}
+
+
+
+Asterix, se ricordate, sconfisse la Casa che Rende Folli chiedendo un lasciapassare che non esisteva, il lasciapassare A39, come stabilito dalla nuova circolare B65 {side note, sono andato a rivedere quella scena, grafica e animazioni d'altri tempi}, finché a impazzire non furono gli impiegati. Resta l'unica uscita conosciuta. Forse la prossima sarà più silenziosa: nessun trucco, nessuna scala, solo una mattina in un ufficio pubblico senza coda, e un impiegato che legge soltanto le pratiche che meritano un essere umano.
 
 Pohl chiedeva alla narrativa di prevedere l'ingorgo. La previsione più difficile potrebbe essere la mattina in cui non si forma.
 
