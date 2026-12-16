@@ -7,7 +7,7 @@ draft: true
 description: "Il futuro forse non arriverà con le interfacce neurali, ma con un modulo che finalmente risponde."
 ---
 
-Una buona storia di fantascienza, dice la frase di solito attribuita a Pohl, dovrebbe prevedere non l'automobile ma l'ingorgo. La narrativa è sempre stata generosa con le automobili. Ci ha promesso cervelli collegati alle macchine e le scarpe che si allacciano da sole di [Ritorno al futuro - Parte II](https://letterboxd.com/film/back-to-the-future-part-ii/) (le scarpe, a dire il vero, alla fine sono arrivate). È stata molto più avara con le piccole cose che cambiano davvero il martedì mattina: nessuno nell'Ottocento ha scritto dei pannolini usa e getta, eppure chiedete a un qualsiasi genitore.
+La fantascienza è sempre stata generosa con le grandi invenzioni. Ci ha promesso cervelli collegati alle macchine e le scarpe che si allacciano da sole di [Ritorno al futuro - Parte II](https://letterboxd.com/film/back-to-the-future-part-ii/) (le scarpe, a dire il vero, alla fine sono arrivate). È stata molto più avara con le piccole cose che cambiano davvero il martedì mattina: nessuno nell'Ottocento ha scritto dei pannolini usa e getta, eppure chiedete a un qualsiasi genitore.
 
 Questo è il primo di tre post su una di queste piccole cose. La piccola cosa è il modulo.
 
@@ -43,9 +43,9 @@ Chi scrive le regole che l'agente segue, e chi controlla l'agente, è il punto i
 
 <br><br>
 
-Asterix, se ricordate, sconfisse la Casa che Rende Folli chiedendo un lasciapassare che non esisteva, il lasciapassare A39, come stabilito dalla nuova circolare B65{{< note >}}Sono andato a rivedere la scena: grafica e animazioni d'altri tempi.{{< /note >}}, finché a impazzire non furono gli impiegati. Resta l'unica uscita conosciuta. Forse la prossima sarà più silenziosa: nessun trucco, nessuna scala, solo una mattina in un ufficio pubblico senza coda, e un impiegato che legge soltanto le pratiche che meritano un essere umano.
+Asterix, se ricordate, sconfisse la Casa che Rende Folli chiedendo un lasciapassare che non esisteva, il lasciapassare A39, come stabilito dalla nuova circolare B65{{< note >}}Sono andato a rivedere la scena: grafica e animazioni d'altri tempi.{{< /note >}}, finché a impazzire non furono gli impiegati. Resta l'unica uscita conosciuta. Forse la prossima sarà più silenziosa: nessun trucco, nessuna scala, solo un impiegato che legge soltanto le pratiche che meritano un essere umano.
 
-Pohl chiedeva alla narrativa di prevedere l'ingorgo. La previsione più difficile potrebbe essere la mattina in cui non si forma.
+Niente cervelli collegati alle macchine, niente scarpe che si allacciano da sole. Solo un martedì mattina senza coda.
 
 <div class="post-credits">
 

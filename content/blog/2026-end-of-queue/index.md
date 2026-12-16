@@ -7,7 +7,7 @@ draft: true
 description: "The future may not arrive with neural jacks, but with a form that finally talks back."
 ---
 
-A good science fiction story, so the line usually credited to Pohl goes, should predict not the automobile but the traffic jam. Fiction has always been generous with automobiles. It promised us brains wired to machines and the self-lacing sneakers of [Back to the Future Part II](https://letterboxd.com/film/back-to-the-future-part-ii/) (the sneakers, to be fair, did eventually show up). It has been much stingier with the small things that actually change a Tuesday morning: nobody in the nineteenth century wrote about disposable nappies, and yet ask any parent.
+Science fiction has always been generous with big inventions. It promised us brains wired to machines and the self-lacing sneakers of [Back to the Future Part II](https://letterboxd.com/film/back-to-the-future-part-ii/) (the sneakers, to be fair, did eventually show up). It has been much stingier with the small things that actually change a Tuesday morning: nobody in the nineteenth century wrote about disposable nappies, and yet ask any parent.
 
 This is the first of three posts about one such small thing. The small thing is the form.
 
@@ -43,9 +43,9 @@ Who writes the rules the agent follows, and who checks the agent, is where thing
 
 <br><br>
 
-Asterix, if you remember, beat the Place That Sends You Mad by asking for a permit that did not exist, Permit A39, as laid down in the new Circular B65{{< note >}}I went back and rewatched the scene: graphics and animation from another era.{{< /note >}}, until the clerks were the ones going mad. It remains the only known exit. Perhaps the next one will be quieter: no trick, no staircase, just a morning in a public office with no queue, and a clerk reading only the files that deserve a human.
+Asterix, if you remember, beat the Place That Sends You Mad by asking for a permit that did not exist, Permit A39, as laid down in the new Circular B65{{< note >}}I went back and rewatched the scene: graphics and animation from another era.{{< /note >}}, until the clerks were the ones going mad. It remains the only known exit. Perhaps the next one will be quieter: no trick, no staircase, just a clerk reading only the files that deserve a human.
 
-Pohl asked fiction to predict the traffic jam. The harder prediction might be the morning it does not form.
+No brains wired to machines, no self-lacing sneakers. Just a Tuesday morning with no queue.
 
 <div class="post-credits">
 
