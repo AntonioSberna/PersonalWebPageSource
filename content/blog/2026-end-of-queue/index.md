@@ -49,6 +49,6 @@ Pohl asked fiction to predict the traffic jam. The harder prediction might be th
 
 <div class="post-credits">
 
-Ideas and text are mine, English Claude Opus 5.5 optimized. The cover illustration is AI-generated from my prompts.
+Ideas and text are mine, English Claude Opus 5.5 optimized. The cover illustration is AI-generated from my prompts by Nano Banana 2.1.
 
 </div>
