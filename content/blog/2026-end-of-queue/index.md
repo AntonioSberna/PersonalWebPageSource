@@ -1,15 +1,15 @@
 ---
 title: "The End of the Queue"
-subtitle: "Agents, forms and the people who read them (1/3)"
+subtitle: "Who answers for the agent, from an ID card to a house (1/3)"
 date: 2026-12-15
-place: "San Diego"
+place: "Pescara"
 draft: true
 description: "The future may not arrive with neural jacks, but with a form that finally talks back."
 ---
 
 A good science fiction story, so the line usually credited to Frederik Pohl goes, should predict not the automobile but the traffic jam. Fiction has always been generous with automobiles. It promised us brains wired to machines and the self-lacing sneakers of [Back to the Future Part II](https://letterboxd.com/film/back-to-the-future-part-ii/) (the sneakers, to be fair, did eventually show up). It has been much stingier with the small things that actually change a Tuesday morning: nobody in the nineteenth century wrote about disposable nappies, and yet ask any parent.
 
-This is the first of three posts about one such small thing{{< note >}}The second post will look at progressivism, impartial commissions and who trains the impartial. The third at what is left of the engineer once an agent can do the whole job, stamp included.{{< /note >}}. The small thing is the form.
+This is the first of three posts about one such small thing{{< note >}}The second post will look at progressivism, impartial commissions and who trains the impartial. The third at what is left of the engineer once an agent can design a family house, stamp included, and why the house might be exactly what to leave to the agent.{{< /note >}}. The small thing is the form.
 
 ## A questionnaire that listened
 
