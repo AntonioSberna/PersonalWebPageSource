@@ -49,6 +49,6 @@ Niente cervelli collegati alle macchine, niente scarpe che si allacciano da sole
 
 <div class="post-credits">
 
-Idee e testo sono miei, inglese ottimizzato da Claude Opus 5.5. L'illustrazione di copertina è generata con l'AI a partire dai miei prompt.
+Idee e testo sono miei, inglese ottimizzato da Claude Opus 5.5. L'illustrazione di copertina è generata con Nano Banana 3 a partire dai miei prompt.
 
 </div>
