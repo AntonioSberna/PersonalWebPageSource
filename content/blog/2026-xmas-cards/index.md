@@ -7,7 +7,7 @@ draft: true
 description: "Same prompt, seven LLMs, seven Christmas greetings. And an eighth one."
 ---
 
-Christmas is coming, and with it the season of greetings sent in bulk. This year I thought I would outsource mine (only partly, don't worry). I gave the same prompt to seven LLMs, ChatGPT, Claude, DeepSeek, Gemini, Grok, Kimi and Mistral's Le Chat, each in a fresh chat, with nothing else to go on:
+Christmas is coming, and with it the season of greetings sent in bulk. This year I thought I would outsource mine (only partly, don't worry) with this tiny silly experiment (unsollicited). I gave the same prompt to seven LLMs, ChatGPT, Claude, DeepSeek, Gemini, Grok, Kimi and Mistral's Le Chat, each in a fresh chat, with nothing else to go on:
 
 > Read my blog at https://antoniosberna.github.io/blog/. Open as many posts as you need to understand its topics and style, so that the greeting fits. Then write a Christmas and holiday greeting for its readers, in English, about 200 words, to be published on the blog on 24 December. Voice, form and style are up to you. Use your creativity freely and take risks: I prefer something surprising to something safe. Sign it with your own name. Reply with the greeting only. If you cannot open the blog, reply only with: "I could not open the blog."
 
