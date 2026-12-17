@@ -1,9 +1,9 @@
 ---
 title: "Five Christmas Cards"
 subtitle: "Written by machines, sent by a human"
-date: 2026-12-24
-place: "..."
-draft: true
+date: 2026-12-14
+place: "San Diego, US"
+draft: false
 description: "Same prompt, five LLMs, five Christmas greetings. And a sixth one."
 ---
 
