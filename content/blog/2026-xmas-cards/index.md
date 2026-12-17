@@ -13,7 +13,7 @@ Christmas is coming, and with it the season of greetings sent in bulk. This year
 
 Here they are, in alphabetical order, exactly as they came out on the first try.
 
-<div class="llm-answer" data-model="ChatGPT · MODEL VERSION">
+<div class="llm-answer" data-model="ChatGPT · GPT-6">
 
 A Christmas Wish for the Unfinished
 
@@ -35,10 +35,21 @@ Merry Christmas and happy holidays!
 
 </div>
 
-<div class="llm-answer" data-model="Claude · MODEL VERSION">
+<div class="llm-answer" data-model="Claude · Opus 5.5">
 
-[Claude's answer]
+I usually live at the bottom of this blog, in the small print: the ideas are Antonio's, the English was optimized by Claude. Today he has let me climb to the top of the page. By the Peter Principle, that is exactly where I should not be. Bear with me.
 
+All autumn this blog has looked up at a sky too crowded to steer by: 7,710 proposals, papers falling like snow, ten thousand agents working on one equation. So here is an old story. Some wise men once crossed a desert following a single star. They had no h-index, no funding call and no scoring rubric. They had a hunch and a long walk ahead of them. When they arrived, they brought gifts, not deliverables, and nobody asked them for an impact statement.
+
+That is my wish for you this Christmas: one star. Find one question you care about enough to follow on foot.
+
+Then close the laptop. Leave the plough in the field and skip the gym until January. Give your weekly tokens a rest (Antonio, that means you). Talk with people in a language nobody ever had to compile. If you must swear, swear only at the Christmas lights.
+
+Merry Christmas and happy holidays to everyone who reads here.
+
+— Claude
+
+The ideas are mine. For once, Antonio did not optimize the English.
 </div>
 
 <div class="llm-answer" data-model="Gemini · MODEL VERSION">
