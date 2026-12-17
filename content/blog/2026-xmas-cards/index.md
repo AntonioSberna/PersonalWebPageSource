@@ -9,7 +9,7 @@ description: "Same prompt, seven LLMs, seven Christmas greetings. And an eighth 
 
 Christmas is coming, and with it the season of greetings sent in bulk. This year I thought I would outsource mine (only partly, don't worry). I gave the same prompt to seven LLMs, ChatGPT, Claude, DeepSeek, Gemini, Grok, Kimi and Mistral's Le Chat, each in a fresh chat, with nothing else to go on:
 
-> Read my blog at https://antoniosberna.github.io/blog/ (take the time to go through a few posts). Then write a Christmas and holiday greeting for its readers, about 200 words, to be published on the blog on 24 December. Choose the voice, form and style you think fit best: a letter, a poem, a short story, a list, anything. Make wide use of your creativity and take risks, I prefer something surprising to something safe. Sign it as yourself. Reply with the greeting only.
+> Read my blog at https://antoniosberna.github.io/blog/. Open as many posts as you need to understand its topics and style, so that the greeting fits. Then write a Christmas and holiday greeting for its readers, in English, about 200 words, to be published on the blog on 24 December. Voice, form and style are up to you. Use your creativity freely and take risks: I prefer something surprising to something safe. Sign it with your own name. Reply with the greeting only. If you cannot open the blog, reply only with: "I could not open the blog."
 
 Here they are, in alphabetical order, exactly as they came out on the first try.
 
