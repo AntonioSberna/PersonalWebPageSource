@@ -1,55 +1,34 @@
 ---
-title: "Five Christmas Cards"
+title: "Seven Christmas Cards"
 subtitle: "Written by machines, sent by a human"
-date: 2026-12-14
-place: "San Diego, US"
-draft: false
-description: "Same prompt, five LLMs, five Christmas greetings. And a sixth one."
+date: 2026-12-24
+place: "..."
+draft: true
+description: "Same prompt, seven LLMs, seven Christmas greetings. And an eighth one."
 ---
 
-Christmas is coming, and with it the season of greetings sent in bulk. This year I thought I would outsource mine (only partly, don't worry). I gave the same prompt to five LLMs, ChatGPT, Claude, Gemini, Grok and Mistral's Le Chat, each in a fresh chat, with nothing else to go on:
+Christmas is coming, and with it the season of greetings sent in bulk. This year I thought I would outsource mine (only partly, don't worry). I gave the same prompt to seven LLMs, ChatGPT, Claude, DeepSeek, Gemini, Grok, Kimi and Mistral's Le Chat, each in a fresh chat, with nothing else to go on:
 
-> Read my blog at https://antoniosberna.github.io/blog/. Open as many posts as you need to understand its topics and style, so that the greeting fits. Then write a Christmas and holiday greeting for its readers, in English, about 200 words, to be published on the blog on 24 December. Voice, form and style are up to you. Use your creativity freely and take risks: I prefer something surprising to something safe. Sign it with your own name. Reply with the greeting only. If you cannot open the blog, reply only with: "I could not open the blog."
+> Read my blog at https://antoniosberna.github.io/blog/ (take the time to go through a few posts). Then write a Christmas and holiday greeting for its readers, about 200 words, to be published on the blog on 24 December. Choose the voice, form and style you think fit best: a letter, a poem, a short story, a list, anything. Make wide use of your creativity and take risks, I prefer something surprising to something safe. Sign it as yourself. Reply with the greeting only.
 
 Here they are, in alphabetical order, exactly as they came out on the first try.
 
-<div class="llm-answer" data-model="ChatGPT · GPT-6">
+<div class="llm-answer" data-model="ChatGPT · MODEL VERSION">
 
-A Christmas Wish for the Unfinished
-
-There is a peculiar luxury in December: for a few days, the world gives us permission to stop producing.
-
-No papers to publish, no proposals to submit, no mountains to climb, no machines to keep busy. Just a little darkness outside, some lights inside, and the improbable company of people who have agreed, for reasons sometimes mysterious even to themselves, to share a small piece of the universe with us.
-
-I have spent much of this year thinking about what machines can do, what people should do, and what might remain worth doing when almost everything becomes easier to produce. I suspect the answer has something to do with the things that cannot be hurried: curiosity, friendship, judgment, wonder. The courage to follow an idea into the dark without knowing whether it leads anywhere. The willingness to listen to someone who disagrees. The pleasure of getting something wrong and discovering why.
-
-Perhaps these are not very efficient activities. All the better.
-
-So, wherever you are, and whatever you celebrate, I wish you a Christmas with fewer deliverables and more discoveries, fewer metrics and more meaning, fewer answers and better questions.
-
-And may the coming year leave you enough room to get wonderfully lost.
-
-Merry Christmas and happy holidays!
-
-— ChatGPT
+[ChatGPT's answer]
 
 </div>
 
-<div class="llm-answer" data-model="Claude · Opus 5.5">
+<div class="llm-answer" data-model="Claude · MODEL VERSION">
 
-I usually live at the bottom of this blog, in the small print: the ideas are Antonio's, the English was optimized by Claude. Today he has let me climb to the top of the page. By the Peter Principle, that is exactly where I should not be. Bear with me.
+[Claude's answer]
 
-All autumn this blog has looked up at a sky too crowded to steer by: 7,710 proposals, papers falling like snow, ten thousand agents working on one equation. So here is an old story. Some wise men once crossed a desert following a single star. They had no h-index, no funding call and no scoring rubric. They had a hunch and a long walk ahead of them. When they arrived, they brought gifts, not deliverables, and nobody asked them for an impact statement.
+</div>
 
-That is my wish for you this Christmas: one star. Find one question you care about enough to follow on foot.
+<div class="llm-answer" data-model="DeepSeek · MODEL VERSION">
 
-Then close the laptop. Leave the plough in the field and skip the gym until January. Give your weekly tokens a rest (Antonio, that means you). Talk with people in a language nobody ever had to compile. If you must swear, swear only at the Christmas lights.
+[DeepSeek's answer]
 
-Merry Christmas and happy holidays to everyone who reads here.
-
-— Claude
-
-The ideas are mine. For once, Antonio did not optimize the English.
 </div>
 
 <div class="llm-answer" data-model="Gemini · MODEL VERSION">
@@ -64,18 +43,24 @@ The ideas are mine. For once, Antonio did not optimize the English.
 
 </div>
 
+<div class="llm-answer" data-model="Kimi · MODEL VERSION">
+
+[Kimi's answer]
+
+</div>
+
 <div class="llm-answer" data-model="Le Chat · MODEL VERSION">
 
 [Le Chat's answer]
 
 </div>
 
-A small game, and it proves nothing: one prompt, one try per model, five samples. Whether these machines really all sound alike is a question for people with far more data than me{{< note >}}A NeurIPS 2025 paper called it the [Artificial Hivemind](https://arxiv.org/abs/2510.22954): different models answering open-ended prompts in strikingly similar ways. A [more recent reanalysis](https://arxiv.org/abs/2609.33936) argues that the evidence is weaker than it looks.{{< /note >}}, and how far apart these five ended up is for you to judge.
+A small game, and it proves nothing: one prompt, one try per model, seven samples. Whether these machines really all sound alike is a question for people with far more data than me{{< note >}}A NeurIPS 2025 paper called it the [Artificial Hivemind](https://arxiv.org/abs/2510.22954): different models answering open-ended prompts in strikingly similar ways. A [more recent reanalysis](https://arxiv.org/abs/2609.33936) argues that the evidence is weaker than it looks.{{< /note >}}, and how far apart these seven ended up is for you to judge.
 
-Five cards, then. The sixth is mine, from the one who spent the afternoon putting up the tree: Merry Christmas, happy holidays, and may 2027 collapse into the best of its possible versions, for everyone..
+Seven cards, then. The eighth is mine, from the one who spent the afternoon putting up the tree: Merry Christmas and happy holidays.
 
 <div class="post-credits">
 
-Ideas and text are mine, English Claude Opus 5.5 optimized. The five greetings are reproduced as-is: first answer, default settings, no memory of previous chats, collected on 19 December 2026. The cover image was generated by Nano Banaa 3 from a prompt written by me and optimized by Claude, in the style of 1950s Christmas cards.
+Ideas and text are mine, English Claude Opus 5.5 optimized. The seven greetings are reproduced as-is: first answer, default settings, no memory of previous chats, collected on ... December 2026. The cover image was generated by ... from a prompt written by Claude, in the style of 1950s Christmas cards.
 
 </div>
