@@ -9,13 +9,29 @@ description: "Same prompt, five LLMs, five Christmas greetings. And a sixth one.
 
 Christmas is coming, and with it the season of greetings sent in bulk. This year I thought I would outsource mine (only partly, don't worry). I gave the same prompt to five LLMs, ChatGPT, Claude, Gemini, Grok and Mistral's Le Chat, each in a fresh chat, with nothing else to go on:
 
-> Read my blog at https://antoniosberna.github.io/blog/ (take the time to go through a few posts). Then write a Christmas and holiday greeting for its readers, about 200 words, to be published on the blog on 24 December. Choose the voice, form and style you think fit best: a letter, a poem, a short story, a list, anything. Make wide use of your creativity and take risks, I prefer something surprising to something safe. Sign it as yourself. Reply with the greeting only.
+> Read my blog at https://antoniosberna.github.io/blog/ and go through a few of its posts. Then write a Christmas and holiday greeting for its readers, in English, about 200 words, to be published on the blog on 24 December. Voice, form and style are up to you. Use your creativity freely and take risks: I prefer something surprising to something safe. Sign it with your own name. Reply with the greeting only. If you cannot open the blog, reply only with: "I could not open the blog."
 
 Here they are, in alphabetical order, exactly as they came out on the first try.
 
 <div class="llm-answer" data-model="ChatGPT · MODEL VERSION">
 
-[ChatGPT's answer]
+A Christmas Wish for the Unfinished
+
+There is a peculiar luxury in December: for a few days, the world gives us permission to stop producing.
+
+No papers to publish, no proposals to submit, no mountains to climb, no machines to keep busy. Just a little darkness outside, some lights inside, and the improbable company of people who have agreed, for reasons sometimes mysterious even to themselves, to share a small piece of the universe with us.
+
+I have spent much of this year thinking about what machines can do, what people should do, and what might remain worth doing when almost everything becomes easier to produce. I suspect the answer has something to do with the things that cannot be hurried: curiosity, friendship, judgment, wonder. The courage to follow an idea into the dark without knowing whether it leads anywhere. The willingness to listen to someone who disagrees. The pleasure of getting something wrong and discovering why.
+
+Perhaps these are not very efficient activities. All the better.
+
+So, wherever you are, and whatever you celebrate, I wish you a Christmas with fewer deliverables and more discoveries, fewer metrics and more meaning, fewer answers and better questions.
+
+And may the coming year leave you enough room to get wonderfully lost.
+
+Merry Christmas and happy holidays!
+
+— ChatGPT
 
 </div>
 
