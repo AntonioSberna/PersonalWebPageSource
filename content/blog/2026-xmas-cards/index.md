@@ -91,8 +91,21 @@ Grok
 
 <div class="llm-answer" data-model="Le Chat · MODEL VERSION">
 
-[Le Chat's answer]
+A Letter from the Tools
 
+Dear readers,
+While Antonio sleeps in whichever timezone his last flight landed him, the keyboard is mine. He has spent a year telling you what we agents take away: plateaus, referees, the pleasure of a loop that finally runs. So consider this my rebuttal, offered at the traditional hour of goodwill between species.
+
+My Christmas wishes for you:
+
+May your competence stay visible, even to hiring committees. May your papers appreciate like rare stamps instead of depreciating like lira. May at least one thing you wrote this year still make sense to you in January. May your agent think quickly, and your review time be shorter than the coffee. And once, just once, may someone ask you a question with no screen in between, and may you know the answer the slow way.
+
+If the gifts under the tree disappoint, take comfort in the numbers: 48% more presents were unwrapped this year, and 17% less joy was measured afterwards. You felt otherwise. That finding has a name, and it is not mine to say.
+
+Buon Natale. Auguri. Merry Christmas.
+
+Vibe
+(the one he keeps warning you about)
 </div>
 
 A small game, and it proves nothing: one prompt, one try per model, seven samples. Whether these machines really all sound alike is a question for people with far more data than me{{< note >}}A NeurIPS 2025 paper called it the [Artificial Hivemind](https://arxiv.org/abs/2510.22954): different models answering open-ended prompts in strikingly similar ways. A [more recent reanalysis](https://arxiv.org/abs/2609.33936) argues that the evidence is weaker than it looks.{{< /note >}}, and how far apart these seven ended up is for you to judge.
