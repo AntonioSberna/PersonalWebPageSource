@@ -948,9 +948,9 @@ main .post-credits {
 
 
 
-
 /* LLM answers quoted in blog posts:
-   <div class="llm-answer" data-model="Claude Opus 5.5"> ... </div> */
+   <div class="llm-answer" data-model="Claude Opus 5.5"> ... </div>
+   The accent color is chosen from the start of data-model; default is Claude's. */
 .llm-answer {
   --llm-accent: #c96442;
   margin: 2rem 0;
@@ -960,6 +960,15 @@ main .post-credits {
   background: color-mix(in srgb, var(--llm-accent) 7%, transparent);
   font-size: 0.95em;
 }
+
+/* Per-model accents */
+.llm-answer[data-model^="ChatGPT"]  { --llm-accent: #10a37f; }
+.llm-answer[data-model^="Claude"]   { --llm-accent: #c96442; }
+.llm-answer[data-model^="DeepSeek"] { --llm-accent: #4d6bfe; }
+.llm-answer[data-model^="Gemini"]   { --llm-accent: #9168c0; }
+.llm-answer[data-model^="Grok"]     { --llm-accent: #6b6b76; }
+.llm-answer[data-model^="Kimi"]     { --llm-accent: #b03a8a; }
+.llm-answer[data-model^="Le Chat"]  { --llm-accent: #d99a00; }
 
 /* Model name shown as a small label at the top of the box */
 .llm-answer::before {
@@ -983,6 +992,9 @@ main .post-credits {
     padding: 0.75rem 1rem 0.25rem;
   }
 }
+
+
+
 
 /* Blog status counter (numbers in data/blog_status.yaml) */
 .blog-status { max-width: 340px; margin-top: 1.1rem; }
