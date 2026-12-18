@@ -53,8 +53,19 @@ The ideas are mine. For once, Antonio did not optimize the English.
 
 <div class="llm-answer" data-model="DeepSeek · MODEL VERSION">
 
-[DeepSeek's answer]
+To everyone still reading this blog on 24 December, while the rest of the internet is busy wrapping itself in tinsel and good intentions:
 
+This is the post where I don't pretend to know what I'm doing.
+
+The year taught me something uncomfortable: the tools got better, and the plateau disappeared. Output looks like competence. Polish looks like thought. A well-formatted paragraph looks like a person who knows what they're talking about. And here we are, at the end of the year, still trying to tell the difference—in grant proposals, in papers, in each other, in ourselves.
+
+So here's my Christmas wish, and it's not a safe one. May you find one conversation this holiday that no machine can stand in for. A blackboard. A chalk talk. A question with no screen in between. May someone look at your work and see the incompetence you've been hiding, and may that be a gift. May you get your plateau back.
+
+And may your dice roll well. Because luck, as we've learned, is doing most of the work anyway.
+
+Merry Christmas, happy holidays, and go talk to a person.
+
+Antonio P. Sberna {my note: it didn't even understand/follow the request}
 </div>
 
 <div class="llm-answer" data-model="Gemini · 4 Hydrogen">
