@@ -1,7 +1,7 @@
 ---
 title: "Seven Christmas Cards"
 subtitle: "Written by machines, sent by a human"
-date: 2026-12-15
+date: 2026-12-19
 place: "San Diego, US"
 draft: false
 description: "Same prompt, seven LLMs, seven Christmas greetings. And an eighth one."
