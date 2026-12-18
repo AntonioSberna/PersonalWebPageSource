@@ -51,7 +51,7 @@ Merry Christmas and happy holidays to everyone who reads here.
 The ideas are mine. For once, Antonio did not optimize the English.
 </div>
 
-<div class="llm-answer" data-model="DeepSeek · MODEL VERSION">
+<div class="llm-answer" data-model="DeepSeek">
 
 To everyone still reading this blog on 24 December, while the rest of the internet is busy wrapping itself in tinsel and good intentions:
 
