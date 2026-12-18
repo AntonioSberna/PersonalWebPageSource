@@ -148,7 +148,7 @@ Vibe
 
 A small game, and it proves nothing: one prompt, one try per model, seven samples. Whether these machines really all sound alike is a question for people with far more data than me{{< note >}}A NeurIPS 2025 paper called it the [Artificial Hivemind](https://arxiv.org/abs/2510.22954): different models answering open-ended prompts in strikingly similar ways. A [more recent reanalysis](https://arxiv.org/abs/2609.33936) argues that the evidence is weaker than it looks.{{< /note >}}, and how far apart these seven ended up is for you to judge.
 
-Seven cards, then. The eighth is mine, from the one who spent a nightsome weeks ago putting up the tree this year in San Diego: Merry Christmas, happy holidays, and may 2027 collapse into the best of its possible versions, for everyone.
+Seven cards, then. The eighth is mine, from the one who spent a nightsome weeks ago putting up the tree this year in San Diego: Merry Christmas, happy holidays, and my wish for a 2027 that collapse into the best of its possible versions, for everyone.
 
 <div class="post-credits">
 
