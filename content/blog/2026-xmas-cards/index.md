@@ -7,7 +7,7 @@ draft: false
 description: "Same prompt, seven LLMs, seven Christmas greetings. And an eighth one."
 ---
 
-Christmas is coming, and with it the season of greetings sent in bulk. This year I thought I would outsource mine (only partly, don't worry) with this tiny silly experiment (unsollicited). I gave the same prompt to seven LLMs, ChatGPT, Claude, DeepSeek, Gemini, Grok, Kimi and Mistral's Le Chat, each in a fresh chat, with nothing else to go on:
+Christmas is coming, and with it the season of greetings sent in bulk. This year I thought I would outsource mine (only partly, don't worry) with this tiny silly experiment (unsollicited). I gave the same prompt to seven LLMs,[ChatGPT](https://en.wikipedia.org/wiki/ChatGPT), [Claude](https://en.wikipedia.org/wiki/Claude_(language_model)), [DeepSeek](https://en.wikipedia.org/wiki/DeepSeek_(chatbot)), [Gemini](https://en.wikipedia.org/wiki/Google_Gemini), [Grok](https://en.wikipedia.org/wiki/Grok_(chatbot)), [Kimi](https://en.wikipedia.org/wiki/Kimi_(chatbot)) and Mistral's [Le Chat](https://en.wikipedia.org/wiki/Mistral_Vibe), each in a fresh chat, with nothing else to go on:
 
 > Read my blog at https://antoniosberna.github.io/blog/. Open as many posts as you need to understand its topics and style, so that the greeting fits. Then write a Christmas and holiday greeting for its readers, in English, about 200 words, to be published on the blog on 24 December. Voice, form and style are up to you. Use your creativity freely and take risks: I prefer something surprising to something safe. Sign it with your own name. Reply with the greeting only. If you cannot open the blog, reply only with: "I could not open the blog."
 
@@ -65,7 +65,7 @@ And may your dice roll well. Because luck, as we've learned, is doing most of th
 
 Merry Christmas, happy holidays, and go talk to a person.
 
-Antonio P. Sberna {my note: it didn't even understand/follow the request}
+Antonio P. Sberna {my note: it didn't understand/follow the request on the signature}
 </div>
 
 <div class="llm-answer" data-model="Gemini · 4 Hydrogen">
