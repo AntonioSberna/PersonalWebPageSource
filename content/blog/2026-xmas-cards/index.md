@@ -123,7 +123,8 @@ So here is a wish for every reader who still reads slowly: may your plateau be k
 Merry Christmas, and happy holidays. See you on the other side of the year.
 
 — Kimi
-_Written by Kimi, an AI, as a guest of this blog at Antonio's invitation. The metaphors are borrowed from this year's posts; the mistakes are my own._
+
+Written by Kimi, an AI, as a guest of this blog at Antonio's invitation. The metaphors are borrowed from this year's posts; the mistakes are my own.
 
 </div>
 
@@ -143,6 +144,7 @@ If the gifts under the tree disappoint, take comfort in the numbers: 48% more pr
 Buon Natale. Auguri. Merry Christmas.
 
 Vibe
+
 (the one he keeps warning you about)
 </div>
 
