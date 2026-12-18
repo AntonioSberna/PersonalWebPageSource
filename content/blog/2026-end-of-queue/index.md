@@ -3,7 +3,7 @@ title: "The End of the Queue"
 subtitle: "Who answers for the agent, from an ID card to a house (1/3)"
 date: 2026-12-15
 place: "Pescara"
-draft: true
+draft: false
 description: "The future may not arrive with neural jacks, but with a form that finally talks back."
 ---
 
@@ -17,7 +17,7 @@ I answered, and kept thinking about how this might (perhaps) change our lives, l
 
 For me, bureaucracy is boxes. Boxes always slightly too small for what has to go in them. My tax code, three times, on the same form. Then months of waiting while a clerk (all my gratitude to the people whose job is to read what I write in those boxes) works down to my sheet in a pile that, in my head, always lives in the Place That Sends You Mad from [The Twelve Tasks of Asterix](https://letterboxd.com/film/the-twelve-tasks-of-asterix/): the legendary Permit A38, counters that send you to other counters in endless runs up and down Escher staircases. I watched it countless times as a child, and only now found out it is fifty years old. Digging around for this post, I also read that in Germany "Passierschein A38" is still shorthand for administrative absurdity. Some satire ages badly; some becomes a reference manual.
 
-{{< side src="burocracy_museum.jpeg" pos="right" width="38%" caption="Late Paper Age, early twenty-first century." >}}
+<!-- {{< side src="burocracy_museum.jpeg" pos="right" width="38%" caption="Late Paper Age, early twenty-first century." >}} -->
 
 ## A form that talks back
 
@@ -31,7 +31,7 @@ In 2001 Berners-Lee, Hendler and Lassila opened their [Scientific American artic
 
 The office manager never quite got round to it. Last month the same magazine announced that [the agentic web is here](https://www.technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here/), only it arrived the other way round: instead of the web learning to speak to machines, the machines learnt to read pages written for people. Ethan Mollick put it bluntly: it is here "earlier than people expect". The research community has started [mapping it](https://arxiv.org/abs/2507.21206) as a field of its own.
 
-{{< side src="library_agent.jpeg" pos="left" width="33%" caption="Shelved since 2001." >}}
+<!-- {{< side src="library_agent.jpeg" pos="left" width="33%" caption="Shelved since 2001." >}} -->
 
 Bureaucracy, interestingly, took the Semantic Web road. The European Union wrote the [once-only principle](https://single-market-economy.ec.europa.eu/single-market/single-digital-gateway_en) into law in 2018 (give the administration a piece of information once, and it should never ask again) and has been building the technical system to exchange evidence between authorities, ontologies{{< note >}}How far an agent can be trusted to apply rules that were never written down in machine-readable form is a question for the third post in this series.{{< /note >}} included. It is the office manager's job, done at continental scale. Agents do not need to wait for it to be finished, though they will be glad of it when it is.
 
@@ -41,11 +41,11 @@ Which leaves the question running through this whole series: who answers for wha
 
 So I would not abolish the form. I would move it backstage. A form is, after all, an algorithm written to assess human situations: a fixed sequence of questions leading to a decision{{< note >}}Rather like the difference between a multiple-choice written exam and an oral one. But that is another post, still cooking, born like this one from a few things in life that happened to cross.{{< /note >}}. The agent talks with the citizen, but in the end it has to "fill in" that form, answering those same questions. The difference is that each answer can come with a degree of confidence, a distribution rather than a bare yes or no. Weather forecasts already work this way. Behind the answer to "will it rain tomorrow?" sits a probabilistic calculation that almost nobody looks at: we want the verdict and, perhaps, how far to trust it, which websites tuck away in a small icon in a corner of the page{{< note >}}In Europe my go-to is [meteoblue](https://content.meteoblue.com/en/research-education/specifications/weather-variables/predictability/), which shows the predictability of each day's forecast: a small target icon in the seven-day view, a coloured bar in the fourteen-day one.{{< /note >}}. Forms would work the same way: the citizen gets a yes or a no, and the calculation stays backstage. How high the overall confidence of the form must be, a kind of joint confidence region across all the answers, depends on what is at stake: renewing an ID card can settle for little, a building permit will demand much more, and below the threshold the file goes to a human, who reads the whole conversation and whom the citizen can always ask to speak to. The form stops being the interface and becomes the receipt. A good place to start is a procedure with high volume and low stakes, a change of address or a certificate renewal, measuring the numbers that matter to the person on the other side: the time between the first question and the answer, and how many files are wrongly accepted or wrongly rejected, the false positives and false negatives.
 
-{{< side src="weather-burocracy.jpeg" pos="right" width="40%" caption="Mostly sunny, with patchy fog over question 7." >}}
+<!-- {{< side src="weather-burocracy.jpeg" pos="right" width="40%" caption="Mostly sunny, with patchy fog over question 7." >}} -->
 
 Then there is a doubt I cannot yet settle. A gossiping clerk can already repeat what they read at the office, but they remain a gossip, with a limited memory and an audience that does not reach beyond the coffee machine in the corridor. A machine that talks to everyone collects in one place the personal records, health data, and philosophical and political convictions of an entire country, or of several. A survey solves this by anonymising and aggregating; bureaucracy cannot, because every file has to stay tied to a person. We will need a way to keep apart what a conversation, by its nature, brings together. And we will need it soon.
 
-{{< side src="agent_tea.jpeg" pos="left" width="32%" caption="It hears everyone in the building." >}}
+<!-- {{< side src="agent_tea.jpeg" pos="left" width="32%" caption="It hears everyone in the building." >}} -->
 
 Who writes the rules the agent follows, and who checks the agent, is where things get political, and where the next post begins.
 
@@ -53,7 +53,7 @@ Who writes the rules the agent follows, and who checks the agent, is where thing
 
 Perhaps the future of bureaucracy will have nothing spectacular about it: a counter that answers everyone, straight away, and a clerk with a pile that is finally low, made only of the files that deserve a human.
 
-No brains wired to machines, no self-lacing sneakers. Just a Tuesday morning with no queue at the visa counter.
+No brains wired to machines, no self-lacing sneakers. Just a Tuesday morning with no queue at the visa counter.s 
 
 <div class="post-credits">
 
