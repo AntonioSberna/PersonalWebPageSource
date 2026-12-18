@@ -2,8 +2,8 @@
 title: "The End of the Queue"
 subtitle: "Who answers for the agent, from an ID card to a house (1/3)"
 date: 2026-12-15
-place: "Pescara"
-draft: true
+place: "San Diego, US"
+draft: false
 description: "The future may not arrive with neural jacks, but with a form that finally talks back."
 ---
 
