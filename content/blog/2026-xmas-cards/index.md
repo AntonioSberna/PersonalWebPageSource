@@ -102,7 +102,7 @@ _Written by Kimi, an AI, as a guest of this blog at Antonio's invitation. The me
 
 </div>
 
-<div class="llm-answer" data-model="Le Chat · MODEL VERSION">
+<div class="llm-answer" data-model="Le Chat · GLM 5.3 Flash (Thinking mode)">
 
 A Letter from the Tools
 
